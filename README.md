@@ -1,7 +1,5 @@
 Currently building [Proust Club](https://github.com/ChloeDelphis/proust-club), a reading garden for Marcel Proust's *In Search of Lost Time*.
 
-[LinkedIn](https://www.linkedin.com/in/chloedelphis/)
-
 
 <!---
 ChloeDelphis/ChloeDelphis is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
